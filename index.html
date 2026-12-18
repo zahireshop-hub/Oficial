@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff9fa">
+    <meta
+      name="description"
+      content="Descubre tu próximo favorito en ZahireShop. Consulta y haz tu pedido por WhatsApp."
+    >
+    <title>ZahireShop | Encuentra tu próximo favorito</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="ZahireShop, inicio">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span class="brand-name">Zahire<span>Shop</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="header-cta" data-whatsapp href="#contacto">Pedir por WhatsApp <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> TU ESTILO, A TU MANERA</p>
+          <h1>Encuentra eso que<br>te hace <em>sentir única.</em></h1>
+          <p class="hero-description">
+            Una selección pensada para ti. Explora el catálogo y escríbenos para hacer tu pedido.
+          </p>
+          <a class="primary-button" href="#catalogo">Descubrir el catálogo <span aria-hidden="true">↓</span></a>
+          <div class="hero-note">
+            <span class="note-heart" aria-hidden="true">♡</span>
+            <span>Atención cercana, siempre por WhatsApp</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Ilustración decorativa en tonos rosados">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-center">
+            <span class="art-kicker">EL DETALLE</span>
+            <span class="art-script">perfecto</span>
+            <span class="art-bottom">TE ESTÁ ESPERANDO</span>
+          </div>
+          <span class="art-sparkle sparkle-one" aria-hidden="true">✳</span>
+          <span class="art-sparkle sparkle-two" aria-hidden="true">✦</span>
+          <span class="art-caption">ZAHIRE SHOP · DESDE VENEZUELA</span>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="catalogo">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> NUESTRA SELECCIÓN</p>
+            <h2>El catálogo</h2>
+          </div>
+          <p class="section-intro">Piezas que hablan de ti.<br>Encuentra tu próxima favorita.</p>
+        </div>
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <p class="catalog-message">Cargando catálogo…</p>
+        </div>
+      </section>
+
+      <section class="about-section" id="nosotros">
+        <span class="about-flower" aria-hidden="true">✿</span>
+        <p class="eyebrow">UN ESPACIO PARA TI</p>
+        <h2>Pequeños detalles.<br><em>Grandes momentos.</em></h2>
+        <p>
+          En ZahireShop creemos que lo que eliges llevar debe hacerte sentir bien.
+          Estamos aquí para ayudarte a encontrarlo.
+        </p>
+        <a class="text-link" data-whatsapp href="#contacto">Conversemos <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacto">
+      <a class="brand footer-brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span class="brand-name">Zahire<span>Shop</span></span>
+      </a>
+      <div class="footer-copy">
+        <p>¿Tienes una pregunta o quieres hacer un pedido?</p>
+        <a data-whatsapp href="#contacto">Escríbenos por WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="copyright">© <span id="current-year"></span> ZahireShop</p>
+    </footer>
+  </body>
+</html>
